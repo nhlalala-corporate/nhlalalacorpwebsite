@@ -79,6 +79,13 @@ export default defineEventHandler(() => {
     },
     {
       id: '12',
+      name: 'Imagicle',
+      logo: '/images/partners/imagicle.png',
+      category: 'Software',
+      description: 'Imagicle delivers AI-powered UC and CX apps, Omnichannel Contact Center & Receptionist with Virtual Agents, Compliance & Quality Recording, and Advanced Analytics, delivering faster, smarter, and easier communication and collaboration across cloud, hybrid, and on-prem environments for Cisco/Webex and Microsoft Teams.'
+    },
+     {
+      id: '13',
       name: 'Microsoft',
       logo: '/images/partners/microsoft.png',
       category: 'Software',
