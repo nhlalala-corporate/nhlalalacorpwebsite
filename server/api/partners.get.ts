@@ -91,6 +91,27 @@ export default defineEventHandler(() => {
       category: 'Software',
       description: 'A Global Leader in next-generation cybersecurity solutions and services.'
     },
+    {
+      id: '14',
+      name: 'Apple',
+      logo: '/images/partners/Apple.webp',
+      category: 'hardware, in-house operating systems, and digital services',
+      description: 'Best known for designing consumer hardware, in-house operating systems, and digital services.'
+    },
+    {
+      id: '15',
+      name: 'Fortinet',
+      logo: '/images/partners/Fortinet.png',
+      category: 'Cybersecurity, networking and security',
+      description: 'Cybersecurity and the convergence of networking and security.'
+    },
+    {
+      id: '16',
+      name: 'Kaspersky',
+      logo: '/images/partners/Kaspersky.png',
+      category: 'Software',
+      description: 'A Global Leader in next-generation cybersecurity solutions and services.'
+    },
   ]
 
   return { partners }
