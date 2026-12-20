@@ -107,10 +107,10 @@ export default defineEventHandler(() => {
     },
     {
       id: '16',
-      name: 'Kaspersky',
-      logo: '/images/partners/Kaspersky.png',
-      category: 'Software',
-      description: 'A Global Leader in next-generation cybersecurity solutions and services.'
+      name: 'Zebra',
+      logo: '/images/partners/Zebra.png',
+      category: 'Hardware & Software',
+      description: 'hardware, software and automation solutions and services for the frontline, from retail to healthcare to manufacturing to logistics and beyond. We’re the market leader in rugged mobile computing, barcode scanning, RFID readers, thermal printing and retail task management software.'
     },
   ]
 
