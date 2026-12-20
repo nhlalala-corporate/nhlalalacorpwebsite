@@ -86,10 +86,10 @@ export default defineEventHandler(() => {
     },
      {
       id: '13',
-      name: 'Microsoft',
-      logo: '/images/partners/microsoft.png',
+      name: 'Kaspersky',
+      logo: '/images/partners/Kaspersky.png',
       category: 'Software',
-      description: 'Leading provider of software, services, devices, and solutions.'
+      description: 'A Global Leader in next-generation cybersecurity solutions and services.'
     },
   ]
 
