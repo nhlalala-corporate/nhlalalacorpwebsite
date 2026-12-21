@@ -38,7 +38,6 @@ const clients = [
   { name: 'GDS Africa', image: 'gds.webp' },
   { name: 'SAHPRA', image: 'SAHPRA.png' },
   { name: 'ERWAT', image: 'ERWAT.png' },
-  { name: 'Bytes', image: 'Bytes.jpg' },
 ]
 
 // Duplicate clients for seamless looping
