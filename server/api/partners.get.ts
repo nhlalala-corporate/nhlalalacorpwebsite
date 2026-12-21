@@ -112,7 +112,36 @@ export default defineEventHandler(() => {
       category: 'Hardware & Software',
       description: 'hardware, software and automation solutions and services for the frontline, from retail to healthcare to manufacturing to logistics and beyond. We’re the market leader in rugged mobile computing, barcode scanning, RFID readers, thermal printing and retail task management software.'
     },
+    {
+      id: '17',
+      name: 'Vyond',
+      logo: '/images/partners/Vyond.webp',
+      category: 'Video Software',
+      description: 'AI video creation platform.'
+    },
+  {
+      id: '18',
+      name: 'Xoralia',
+      logo: '/images/partners/xoralia.svg',
+      category: 'Software',
+      description: 'Policy, procedure and compliance management software for construction and engineering.'
+    },
+    {
+      id: '19',
+      name: 'Allegra',
+      logo: '/images/partners/Allegra.png',
+      category: 'Hardware & Software',
+      description: 'Allegra Healthcare Management is a South African software company that develops and manages technology solutions for healthcare providers.'
+    },
+      {
+      id: '20',
+      name: 'SonarQube',
+      logo: '/images/partners/Sonar.svg',
+      category: 'Hardware & Software',
+      description: 'Helps developers deliver high quality and secure software by analyzing code they write, AI-generated code, and code leveraged from third parties (like open source libraries).'
+    },
   ]
+  
 
   return { partners }
 })
