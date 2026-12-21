@@ -129,7 +129,7 @@ export default defineEventHandler(() => {
     {
       id: '19',
       name: 'Allegra',
-      logo: '/images/partners/Allegra.jpg',
+      logo: '/images/partners/Allegra.jpeg',
       category: 'Hardware & Software',
       description: 'Allegra Healthcare Management is a South African software company that develops and manages technology solutions for healthcare providers.'
     },
