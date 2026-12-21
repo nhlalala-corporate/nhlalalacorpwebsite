@@ -33,12 +33,12 @@ const clients = [
   { name: 'Limpopo Education', image: 'Picture19.png' },
   { name: 'Basic Education', image: 'Picture11.jpg' },
   { name: 'SODESI Technologies', image: 'Picture20.jpg' },
-  { name: 'Ditsong Museums', image: 'Picture13.jpg' }
-  { name: 'FirstTech', image: 'FirstTech.png' }
-  { name: 'GDS Africa', image: 'gds.webp' }
-  { name: 'SAHPRA', image: 'SAHPRA.png' }
-  { name: 'ERWAT', image: 'ERWAT.png' }
-  { name: 'Bytes', image: 'Bytes.jpg' }
+  { name: 'Ditsong Museums', image: 'Picture13.jpg' },
+  { name: 'FirstTech', image: 'FirstTech.png' },
+  { name: 'GDS Africa', image: 'gds.webp' },
+  { name: 'SAHPRA', image: 'SAHPRA.png' },
+  { name: 'ERWAT', image: 'ERWAT.png' },
+  { name: 'Bytes', image: 'Bytes.jpg' },
 ]
 
 // Duplicate clients for seamless looping
