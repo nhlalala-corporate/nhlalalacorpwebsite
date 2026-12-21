@@ -122,14 +122,14 @@ export default defineEventHandler(() => {
   {
       id: '18',
       name: 'Xoralia',
-      logo: '/images/partners/xoralia.svg',
+      logo: '/images/partners/xoralia.png',
       category: 'Software',
       description: 'Policy, procedure and compliance management software for construction and engineering.'
     },
     {
       id: '19',
       name: 'Allegra',
-      logo: '/images/partners/Allegra.png',
+      logo: '/images/partners/Allegra.jpg',
       category: 'Hardware & Software',
       description: 'Allegra Healthcare Management is a South African software company that develops and manages technology solutions for healthcare providers.'
     },
